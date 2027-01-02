@@ -24,9 +24,9 @@
     "@aws-sdk/client-s3": "^3.410.0",
     "@aws-sdk/s3-request-presigner": "^3.410.0",
     "@casl/ability": "^6.5.0",
-    "@copilotkit/react-core": "1.1.0",
-    "@copilotkit/react-textarea": "1.1.0",
-    "@copilotkit/react-ui": "1.1.0",
+    "@copilotkit/react-core": "1.93.2",
+    "@copilotkit/react-textarea": "1.93.2",
+    "@copilotkit/react-ui": "1.93.2",
     "@copilotkit/runtime": "1.1.0",
     "@hookform/resolvers": "^3.3.4",
     "@mantine/core": "^5.10.5",
@@ -130,7 +130,7 @@
     "yup": "^1.4.0"
   },
   "devDependencies": {
-    "@mintlify/scraping": "^3.0.90",
+    "@mintlify/scraping": "^3.0.189",
     "@nestjs/schematics": "^10.0.1",
     "@nestjs/testing": "^10.0.2",
     "@nx/eslint": "18.0.8",
